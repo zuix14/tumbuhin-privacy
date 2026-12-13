@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zuix14.github.io/tumbuhin-privacy/sitemap.xml
